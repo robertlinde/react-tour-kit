@@ -175,7 +175,7 @@ jobs:
 
       - name: Get next version
         id: get_next_version
-        uses: thenativeweb/get-next-version@26d316a30a21decfff832722866808662b844a71 # 2.8.4
+        uses: thenativeweb/get-next-version@4c33a2bf9f3e750ccfd3805f8ad41ddb1943f6ed # 2.8.6
 
       - name: Report
         run: |
@@ -196,7 +196,7 @@ jobs:
           fetch-depth: 0
 
       - name: TruffleHog OSS
-        uses: trufflesecurity/trufflehog@1b6c76a75e7c73c7b84fab503cc15fe4d3b1a821 # v3.100.2
+        uses: trufflesecurity/trufflehog@3dc82c45120c916f3c5bbc5d56f4a75bbb70cb47 # v3.101.0
         with:
           path: ./
           base: ${{ github.event.repository.default_branch }}
