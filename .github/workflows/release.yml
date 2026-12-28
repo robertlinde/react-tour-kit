@@ -24,7 +24,7 @@ jobs:
 
       - name: Get next version
         id: get_next_version
-        uses: thenativeweb/get-next-version@26d316a30a21decfff832722866808662b844a71 # 2.8.4
+        uses: thenativeweb/get-next-version@4c33a2bf9f3e750ccfd3805f8ad41ddb1943f6ed # 2.8.6
 
       # A re-run after the GitHub release failed: the tag exists, so there is no next version, but the release is missing.
       - name: Find an unfinished release
